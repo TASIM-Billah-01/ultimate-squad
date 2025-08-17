@@ -1,0 +1,66 @@
+[
+  {
+    "playerId": 1,
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/KjVWXqB7/Mitchell-Starc.jpg",
+    "role": "Bowler",
+    "battingType": "Left-hand bat",
+    "bowlingType": "Left-arm fast",
+    "biddingPrice": 90,
+    "rating": 9.2
+  },
+
+  {
+    "playerId": 2,
+    "name": "Dale Steyn",
+    "country": "South Africa",
+    "image": "https://i.ibb.co.com/XZyP4jzh/Dale-Steyn.jpg",
+    "role": "Bowler",
+    "battingType": "Right-hand bat",
+    "bowlingType": "Right-arm fast",
+    "biddingPrice": 80,
+    "rating": 9.0
+  },
+  {
+    "playerId": 4,
+    "name": "Brett Lee",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/B5LVQ8N3/Brett-Lee.jpg",
+    "role": "Bowler",
+    "battingType": "Right-hand bat",
+    "bowlingType": "Right-arm fast",
+    "biddingPrice": 70,
+    "rating": 8.8
+  },
+  {
+    "playerId": 5,
+    "name": "AB de Villiers",
+    "country": "South Africa",
+    "image": "https://i.ibb.co.com/Z6C1c1Dw/AB-de-Villiers.jpg",
+    "role": "Batsman",
+    "battingType": "Right-hand bat",
+    "biddingPrice": 100,
+    "rating": 9.7
+  },
+  {
+    "playerId": 3,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "image": "https://i.ibb.co.com/hFZ1yXLK/Kane-Williamson.jpg",
+    "role": "Batsman",
+    "battingType": "Right-hand bat",
+    "biddingPrice": 100,
+    "rating": 9.5
+  },
+  {
+    "playerId": 6,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/4ZWg6xn8/Steve-Smith.jpg",
+    "role": "Batsman",
+    "battingType": "Right-hand bat",
+    "biddingPrice": 90,
+    "rating": 9.3
+  }
+]
